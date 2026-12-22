@@ -11,7 +11,7 @@ body {
     position: relative;
     width: 100%;
     height: clamp(150px, 45vw, min(520px, 67vh));
-    border: black 2px solid;
+    margin-top: 5%;
 }
 .heading {
     position: absolute;
@@ -65,4 +65,39 @@ body {
     position: fixed;
     bottom: 0;
     left: 0;
+    transition: transform 0.1s ease-in;
+}
+.animation:hover {
+    transform: scale(1.1);
+}
+.mecontained {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    height: 100vh;
+    margin-top: 17vw;
+}
+.meintro {
+    width: 60vw;
+}
+.meintrotext {
+    margin-top: 27%;
+    font-family: Short Stack;
+    text-align: center;
+    font-size: 1.7vw;
+    margin-right: 15%;
+    margin-left: 15%;
+}
+.mephoto {
+    width: 39vw;
+    transition: transform 0.1s ease-in;
+}
+.mephoto:hover {
+    transform: rotate(-2deg);
+}
+.mephotofotu {
+    width: 30vw;
+    margin-top: 20%;
+    padding: 5px;
+    border: black solid 3px;
 }
