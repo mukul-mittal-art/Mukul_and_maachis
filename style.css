@@ -11,7 +11,7 @@ body {
     position: relative;
     width: 100%;
     height: clamp(150px, 45vw, min(520px, 67vh));
-    border: black 5px solid;
+    border: black 2px solid;
 }
 .heading {
     position: absolute;
@@ -26,7 +26,7 @@ body {
 }
 .heading1 {
     position: absolute;
-    color: rgba(239, 175, 169, 0.666);
+    color: rgba(239, 175, 169, 0.76);
     font-size: clamp(15px, 3vw, 3.3vw);
     margin: 0;
     left: 50.8%;
@@ -45,4 +45,24 @@ body {
     top: clamp(2%,52%,60%);
     transform: translate(-50%, -50%);
     z-index: 998;
+    
+}
+.heading3 {
+    position: absolute;
+    font-family: Short Stack;
+    color: rgba(216, 72, 59, 0.942);
+    font-size: clamp(15px, 2.5vw, 3.3vw);
+    left: 27%;
+    margin: 0;
+    bottom: 5%;
+    z-index: 999;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 10px;
+}
+.animation {
+    width: 20vw;
+    position: fixed;
+    bottom: 0;
+    left: 0;
 }
