@@ -1,0 +1,48 @@
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-image: radial-gradient(circle at center, rgb(255, 255, 255), rgb(242, 216, 215));
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    justify-content: center;
+}
+.headlol {
+    position: relative;
+    width: 100%;
+    height: clamp(150px, 45vw, min(520px, 67vh));
+    border: black 5px solid;
+}
+.heading {
+    position: absolute;
+    color: rgb(31, 31, 31);
+    font-family: Jaro;
+    font-size:clamp(3.5rem, 17vw, 18vw);
+    margin-bottom: 0;
+    margin-top: 0;
+    left: 50%;
+    top: 20%;
+    transform: translate(-50%, -50%);
+}
+.heading1 {
+    position: absolute;
+    color: rgba(239, 175, 169, 0.666);
+    font-size: clamp(15px, 3vw, 3.3vw);
+    margin: 0;
+    left: 50.8%;
+    transform: translate(-50%, -50%);
+    top: 35%;
+    z-index: 999;
+
+}
+.heading2 {
+    position: absolute;
+    color: rgb(178, 37, 37);
+    font-family: Jaini Purva;
+    font-size: clamp(15px, 15vw, 18vw);
+    margin-top: 0;
+    left: 50%;
+    top: clamp(2%,52%,60%);
+    transform: translate(-50%, -50%);
+    z-index: 998;
+}
