@@ -6,6 +6,7 @@ body {
     padding: 0;
     text-align: center;
     justify-content: center;
+    cursor: url(assets/cursor-frame1.png), auto;
 }
 .headlol {
     position: relative;
