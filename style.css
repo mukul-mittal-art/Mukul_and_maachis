@@ -196,4 +196,24 @@ body {
 .poetlink {
     text-decoration: none;
     color: rgb(216, 72, 59, 0.942);
+    transition: transform 0.1s ease-in;
+}
+.poetlink:hover {
+    color: rgb(31, 31, 31);
+}
+.invert {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 7vw;
+    margin-right: 1vw;
+    margin-top: 1vw;
+}
+.bw {
+    position: fixed;
+    width: 7vw;
+    top: 0;
+    right: 0;
+    margin-right: 9vw;
+    margin-top: 1vw;
 }
