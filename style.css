@@ -81,7 +81,7 @@ body {
     width: 20vw;
     position: fixed;
     bottom: 1vw;
-    left: 0;
+    right: 83%;
     transition: transform 0.1s ease-in;
     z-index: 999;
 }
@@ -269,4 +269,16 @@ body {
 .bw:hover {
     transform: scale(1.05);
     box-shadow: 5px 5px 2px rgba(0, 0, 0, 0.214);
+}
+
+.ART iframe {
+    text-align: center;
+    margin-top: 5vw;
+}
+.ART h1 {
+    margin-bottom: 10vw;
+}
+.ART h2 {
+    margin-bottom: 7vw;
+    line-height: 4vw;
 }
