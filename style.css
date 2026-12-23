@@ -110,6 +110,12 @@ body {
     font-size: 1.7vw;
     margin-right: 15%;
     margin-left: 15%;
+    transition: transform 0.1s ease-in;
+    padding: 10px;
+}
+.meintrotext:hover {
+    transform: scale(1.05) rotate(1deg);
+    border: 3px solid black;
 }
 .mephotofotu {
     width: 39vw;
@@ -136,6 +142,10 @@ body {
     margin-bottom: 2%;
     margin-top: 0;
 }
+.ARTDUMP:hover {
+    transform: scale(1.05);
+    border: 3px solid black;
+}
 .artpiececontainer {
     justify-content: center;
     display: flex;
@@ -161,6 +171,11 @@ body {
     font-size: 1.7vw;
     margin-right: 15%;
     margin-left: 15%;
+    padding: 20px;
+}
+.instaslacktext:hover {
+    transform: scale(1.05) rotate(1deg);
+    border: 3px solid black;
 }
 .insta {
     transition: transform 0.1s ease-in;
@@ -192,9 +207,13 @@ body {
     color: rgb(31, 31, 31);
     font-family: Jaro;
     font-size:clamp(3.5rem, 14vw, 18vw);
-    margin-bottom: 0;
+    margin-bottom: 2vw;
     margin-top: 0;
     text-align: center;
+}
+.poetries:hover {
+    transform: scale(1.05)  ;
+    border: 3px solid black;
 }
 .poet {
     height: 55vh;
@@ -231,6 +250,11 @@ body {
     margin-right: 1vw;
     margin-top: 1vw;
     z-index: 999;
+    transition: transform 0.1s ease-in;
+}
+.invert:hover {
+    transform: scale(1.05);
+    box-shadow: 5px 5px 2px rgba(39, 58, 98, 0.214);
 }
 .bw {
     position: fixed;
@@ -240,4 +264,9 @@ body {
     margin-right: 9vw;
     margin-top: 1vw;
     z-index: 999;
+    transition: transform 0.1s ease-in;
+}
+.bw:hover {
+    transform: scale(1.05);
+    box-shadow: 5px 5px 2px rgba(0, 0, 0, 0.214);
 }
