@@ -130,7 +130,7 @@ body {
     transition: transform 0.1s ease-in;
 }
 .artpiece:hover {
-    transform: scale(1.2);
+    transform: scale(1.1);
     border: 3px black solid;
 }
 .instaslacktext {
@@ -154,4 +154,46 @@ body {
 }
 .slack:hover {
     transform: scale(1.05) rotate(2deg);
+}
+.DOCS {
+    height: 130vh;
+    width: 100%;
+}
+.docs {
+    width: 80%;
+    height: 50vw;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+.poetries {
+    color: rgb(31, 31, 31);
+    font-family: Jaro;
+    font-size:clamp(3.5rem, 14vw, 18vw);
+    margin-bottom: 0;
+    margin-top: 0;
+    text-align: center;
+}
+.poet {
+    height: 55vh;
+    transition: transform 0.1s ease-in;
+}
+.poet:hover {
+    transform: scale(1.1);
+    border: 3px black solid;
+}
+.poets {
+    font-family: Short Stack;
+    color: rgba(216, 72, 59, 0.942);
+    font-size: clamp(15px, 2vw, 3.3vw);
+    left: 27%;
+    margin-bottom: 5vw;
+    margin-top: 0;
+    z-index: 999;
+    text-decoration: underline;
+    text-decoration-thickness: 10px;
+}
+.poetlink {
+    text-decoration: none;
+    color: rgb(216, 72, 59, 0.942);
 }
